@@ -1,0 +1,72 @@
+NOTICE
+======
+
+This repository, "Project Midas mods", is an unofficial collection of mods
+for Project Midas, published by Rudeboy.
+
+It is not the official Project Midas project. The official port is:
+
+  https://github.com/murkantor/Project-Midas
+
+The name "Project Midas" is not licensed (see LICENSE, "Scope of this
+license"). It is used here only to identify the port that these mods are
+built for. Please do not present this repository, its builds or its forks
+as official Project Midas.
+
+Attribution
+-----------
+
+Windows builds and source distributions must include the MIT copyright
+notice and permission notice from LICENSE (copyright (c) 2026 murkantor
+and Project Midas contributors, and copyright (c) 2026 Rudeboy for the
+mod code). Release zips already ship that text as LICENSE.txt.
+
+Please credit:
+
+- Project Midas by murkantor and contributors
+  (https://github.com/murkantor/Project-Midas)
+- the GoldenEye 007 decompilation by KholdFuzion and the n64decomp
+  contributors (https://github.com/n64decomp/007)
+- the 3D Vision mod and any other mods in this repository by Rudeboy
+
+What the Windows builds contain, and what they do not
+-----------------------------------------------------
+
+A release zip is a complete Project Midas Windows build with the named
+mod built in (for 3D Vision v1.2: based on official Project Midas 1.0.2b).
+Official Project Midas itself publishes Windows, Linux and Steam Deck
+zips under the same licence terms (for example the 1.0.2b release).
+
+Each zip ships:
+
+- LICENSE.txt — the MIT licence and its scope section
+- THIRD_PARTY_NOTICES.txt — full licence texts of bundled third-party
+  code (in a 3D Vision v1.2 build: SDL2 and SDL_GameControllerDB under
+  zlib; Fast3D, glad/Khronos and other linked components as listed there)
+
+The zips contain no ROM, no ROM extracts and no GoldenEye game assets.
+Players must supply their own legally obtained GoldenEye 007 (USA)
+cartridge image. GoldenEye 007 is owned by Rare, Nintendo and the Bond
+rights holders.
+
+The compiled executable includes decompiled GoldenEye game code, which
+has no licence (see LICENSE, "Scope of this license"). This repository
+grants no rights to that code, the ROM, or the game. That is the same
+limitation stated by official Project Midas for its own executables.
+
+The 3D Vision v1.2 zip does not include GE:S canister assets or any
+other third-party game assets. Those must not be added to a public
+release until their licence is cleared.
+
+Third-party licences (summary)
+------------------------------
+
+Bundled runtime components keep their own licences. The full texts are
+in THIRD_PARTY_NOTICES.txt inside each release zip. A 3D Vision v1.2
+Windows build includes at least:
+
+- Fast3D renderer by Emill and MaikelChan (MIT)
+- glad by David Herberth, with the Khronos platform header by The
+  Khronos Group (MIT-style)
+- SDL2 by Sam Lantinga and contributors (zlib)
+- SDL_GameControllerDB by Gabriel Jacobo and contributors (zlib)
