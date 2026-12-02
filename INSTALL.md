@@ -1,8 +1,10 @@
 # Installing the 3D Vision mod (Windows)
 
-3D Vision v1.2 ships as a complete [Project Midas](https://github.com/murkantor/Project-Midas) 1.0.2b build for Windows with the mod built in. Download it from this repository's [v1.2 release](https://github.com/Only1Rudeboy/project-midas-mods/releases/tag/v3dvision-1.2).
+3D Vision v1.0 ships as a complete [Project Midas](https://github.com/murkantor/Project-Midas) 1.0.2b build for Windows with the mod built in. Download it from this repository's [v1.0 release](https://github.com/Only1Rudeboy/project-midas-mods/releases/tag/v3dvision-1.0).
 
-It does **not** contain the game: you need your own legally obtained copy of **GoldenEye 007 (USA)** for the N64 as a cartridge image (dumped from your own cartridge). No ROM is included and none will be provided.
+It does **not** contain the game: you need your own legally obtained copy of
+**GoldenEye 007 (USA)** for the N64 as a cartridge image (dumped from your own cartridge).
+No ROM is included and none will be provided.
 
 ## 1. What you need
 
@@ -15,10 +17,10 @@ It does **not** contain the game: you need your own legally obtained copy of **G
 
 ## 2. Install
 
-1. Download `ProjectMidas-3DVision-v1.2-windows.zip` from the
-   [v1.2 release page](https://github.com/Only1Rudeboy/project-midas-mods/releases/tag/v3dvision-1.2).
+1. Download `ProjectMidas-3DVision-v1.0-windows.zip` from the
+   [v1.0 release page](https://github.com/Only1Rudeboy/project-midas-mods/releases/tag/v3dvision-1.0).
    The SHA-256 of the zip is
-   `1030b6a2ebebb2a5c6454d4185e628e47b4089db90849e0d881296c5ba332ef4`.
+   `1ea63c4acbcf3b3972ed0781ab19d6d306e3a7d4ad509176704312f901a743e9`.
 2. Right-click the zip → **Extract All...** and extract it to a folder of your choice, for
    example `C:\Games\ProjectMidas-3DVision`. Do not run the game from inside the zip.
    You can keep it separate from any other Project Midas install; each folder has its own

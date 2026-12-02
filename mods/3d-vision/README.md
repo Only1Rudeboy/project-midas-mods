@@ -1,4 +1,4 @@
-# 3D Vision mod for Project Midas (v1.2)
+# 3D Vision mod for Project Midas (v1.0)
 
 **3D Vision** is a small gameplay mod for [Project Midas](https://github.com/murkantor/Project-Midas),
 the PC port of GoldenEye 007 (N64) built from the decompilation. It is built on the
@@ -23,9 +23,8 @@ the floor map ends. With 3D Vision:
   really hit a wall, floor or ceiling.
 - **Chain-link fences.** Guards see through chain-link fences and mesh gates, and rounds
   pass through them, both the guards' and yours (only while the mod is on).
-- **Glass.** An intact window blocks a guard's sight and shots; once you (or he) shoot it
-  out, he can see and shoot through the opening. Door windows work the same way, the solid
-  part of the door still blocks. Gunshot hearing is unchanged from the original.
+- **Glass.** Guards see through glass panes and door windows, as in the original game. The
+  solid part of a door still blocks. Gunshot hearing is unchanged from the original.
 - **Fair.** No wallhack and no aimbot. Guards do not get better accuracy, faster reactions or
   new behaviour. The original AI, the original hit chance per difficulty and the original
   reaction rules are untouched; only the "can he see / can the bullet get there" question is
@@ -42,41 +41,7 @@ no other AI changes, no new assets.
   not block sight.
 
 See the [installation guide](../../INSTALL.md) to install and switch it on.
-The Windows build is on the [v1.2 release page](https://github.com/Only1Rudeboy/project-midas-mods/releases/tag/v3dvision-1.2).
-
-## Changes
-
-### v1.2 (2026-12-01)
-
-- Glass: an intact glass pane or door window now blocks a guard's sight and his shot line
-  to Bond (in the original game guards see through windows). Once the pane is shattered,
-  or a door's window is shot out, guards see and shoot through the opening; the solid
-  part of a door still blocks. Only while the mod is on; with it off, the original rules apply.
-- Gunshot hearing is unchanged: guards hear unsilenced shots exactly as in the original.
-
-### v1.1 (2026-12-01)
-
-- Chain-link fences: guards see through chain-link fences and mesh gates (Dam's
-  "Mesh Gate" doors), and rounds pass through them — the guards' and Bond's. Only while
-  the mod is on; with it off, mesh gates block sight and shots as in the original.
-  Chain-link that is part of the level itself is drawn as translucent level geometry,
-  which 3D Vision already treats as see- and shoot-through.
-- The 3D Vision switch is now also on the in-mission watch menu
-  (Game Options → Gameplay → Port Options → 3D Vision); it is saved to `midas.ini`.
-  Switching on applies at the next level start, switching off at once.
-
-### v1 (2026-12-01)
-
-First release. Based on the unmodified Project Midas 1.0.2b (upstream commit 9062f9f).
-
-- Guards' line of sight is tested in 3D against the level geometry and against doors,
-  objects and characters with their real height.
-- Guards get a vertical view limit (about 60 degrees up, 70 degrees down).
-- A guard can only hit Bond when the muzzle has a clear 3D line to Bond's body; rounds
-  follow their real 3D path and spark where they hit the level.
-- Original AI, accuracy roll, reaction times and difficulty settings are unchanged.
-- New setting `mod_3dvision` in `midas.ini` (`[display]`, default 0) and a
-  "3D Vision" switch on the Port Options page.
+The Windows build is on the [v1.0 release page](https://github.com/Only1Rudeboy/project-midas-mods/releases/tag/v3dvision-1.0).
 
 ## Credits
 

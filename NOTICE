@@ -33,7 +33,7 @@ What the Windows builds contain, and what they do not
 -----------------------------------------------------
 
 A release zip is a complete Project Midas Windows build with the named
-mod built in (for 3D Vision v1.2: based on official Project Midas 1.0.2b).
+mod built in (for 3D Vision v1.0: based on official Project Midas 1.0.2b).
 Official Project Midas itself publishes Windows, Linux and Steam Deck
 zips under the same licence terms (for example the 1.0.2b release).
 
@@ -41,7 +41,7 @@ Each zip ships:
 
 - LICENSE.txt — the MIT licence and its scope section
 - THIRD_PARTY_NOTICES.txt — full licence texts of bundled third-party
-  code (in a 3D Vision v1.2 build: SDL2 and SDL_GameControllerDB under
+  code (in a 3D Vision v1.0 build: SDL2 and SDL_GameControllerDB under
   zlib; Fast3D, glad/Khronos and other linked components as listed there)
 
 The zips contain no ROM, no ROM extracts and no GoldenEye game assets.
@@ -54,7 +54,7 @@ has no licence (see LICENSE, "Scope of this license"). This repository
 grants no rights to that code, the ROM, or the game. That is the same
 limitation stated by official Project Midas for its own executables.
 
-The 3D Vision v1.2 zip does not include GE:S canister assets or any
+The 3D Vision v1.0 zip does not include GE:S canister assets or any
 other third-party game assets. Those must not be added to a public
 release until their licence is cleared.
 
@@ -62,7 +62,7 @@ Third-party licences (summary)
 ------------------------------
 
 Bundled runtime components keep their own licences. The full texts are
-in THIRD_PARTY_NOTICES.txt inside each release zip. A 3D Vision v1.2
+in THIRD_PARTY_NOTICES.txt inside each release zip. A 3D Vision v1.0
 Windows build includes at least:
 
 - Fast3D renderer by Emill and MaikelChan (MIT)
